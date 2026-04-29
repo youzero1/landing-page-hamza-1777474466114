@@ -11,16 +11,16 @@ export default function CTA() {
           </p>
           <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
             <a
-              href="#pricing"
+              href="/hire"
               className="inline-flex items-center justify-center rounded-lg bg-white px-6 py-3 text-base font-semibold text-indigo-600 shadow-sm hover:bg-indigo-50 transition-colors"
             >
-              Start for free
+              Hire Me — $25
             </a>
             <a
-              href="#"
+              href="#pricing"
               className="inline-flex items-center justify-center rounded-lg border border-white/30 px-6 py-3 text-base font-semibold text-white hover:bg-white/10 transition-colors"
             >
-              Talk to sales
+              View Pricing
             </a>
           </div>
         </div>

@@ -18,10 +18,10 @@ export default function Hero() {
         </p>
         <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
           <a
-            href="#pricing"
+            href="/hire"
             className="inline-flex items-center justify-center rounded-lg bg-indigo-600 px-6 py-3 text-base font-semibold text-white shadow-lg shadow-indigo-500/30 hover:bg-indigo-500 transition-colors"
           >
-            Start for free
+            Hire Me — $25
           </a>
           <a
             href="#features"
